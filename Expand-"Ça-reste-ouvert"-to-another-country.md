@@ -7,8 +7,8 @@ Except this, you can expect thousands of contributions quickly and improve the c
 Please check the following requirements:
 
 - [ ] You are a team of at least 2 people experienced with OpenStreetMap
-- [ ] Translate the app via transifex with your country languages
-- [ ] Translate and adapt some articles to help newcomers (See https://github.com/osmontrouge/caresteouvert_blog/tree/master/fr)
+- [ ] Translate the app via [transifex](https://www.transifex.com/openlevelup/ca-reste-ouvert/languages/) with your country languages
+- [ ] Translate and adapt some articles to help newcomers (See https://github.com/osmontrouge/caresteouvert_blog and create a pull request on osmontrouge/caresteouvert in the articles folder)
 - [ ] Start gathering data about shop open or closed nation wide in https://github.com/PanierAvide/Covid_enseignes/
  - [ ] Once everything has been done and the data have been loaded, you should be busy getting media coverage. So the map will have a lot of contribution and be quickly useful.
 
